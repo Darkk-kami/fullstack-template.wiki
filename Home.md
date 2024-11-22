@@ -10,10 +10,10 @@ This project serves as a template for deploying a full-stack application, combin
 
 ### Monitoring & Observability:
 * Enable detailed system monitoring and application logging using industry-standard tools:
-* * Prometheus: For collecting and querying metrics.
-* * Grafana: For visualizing metrics and building dashboards.
-* * Loki: For centralized logging.
-* * cAdvisor: For container performance insights.
+  * Prometheus: For collecting and querying metrics.
+  * Grafana: For visualizing metrics and building dashboards.
+  * Loki: For centralized logging.
+  * cAdvisor: For container performance insights.
 
 ### Cloud Ready:
 Provide deployment strategies for cloud platforms, complete with configurations for:
